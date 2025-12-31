@@ -1,2 +1,9 @@
-# salgeomalgeo-front
-살겨말겨 프로젝트 프론트 레포입니다.
+# 살겨말겨
+
+This is Salgeomalgeo FE Project.
+
+## Running the code
+
+Run `pnpm i` to install the dependencies.
+
+Run `pnpm run dev` to start the development server.
